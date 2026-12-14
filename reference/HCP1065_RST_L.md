@@ -20,6 +20,14 @@ HCP1065_RST_L()
 
 <https://brain.labsolver.org/hcp_trk_atlas.html>
 
+## Value
+
+A
+[fiber::bundle](https://tractoverse.github.io/fiber/reference/bundle.html)
+object containing the requested tractography bundle, downloaded on
+demand from the package's 'GitHub' release. The bundle contains
+streamlines, point data, and metadata describing the white matter tract.
+
 ## Details
 
 The included bundles are stored as objects of class

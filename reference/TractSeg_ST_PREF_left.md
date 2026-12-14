@@ -46,6 +46,17 @@ TractSeg_ST_PREF_left(subjects = NULL)
       [fiber::bundle](https://tractoverse.github.io/fiber/reference/bundle.html)
       object.
 
+## Value
+
+A
+[fiber::bundle](https://tractoverse.github.io/fiber/reference/bundle.html)
+object if a single subject is requested, or a
+[fiber::bundle_set](https://tractoverse.github.io/fiber/reference/bundle_set.html)
+otherwise, containing the requested tractography bundle(s) downloaded on
+demand from the package's 'GitHub' release. Each bundle contains
+streamlines, point data, and metadata describing the white matter tract
+for one subject.
+
 ## Details
 
 The included bundles are stored as objects of class

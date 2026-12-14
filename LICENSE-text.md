@@ -1,4 +1,4 @@
 # License
 
     YEAR: 2026
-    COPYRIGHT HOLDER: toad authors
+    COPYRIGHT HOLDER: Aymeric Stamm

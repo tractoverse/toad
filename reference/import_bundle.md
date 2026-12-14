@@ -77,16 +77,21 @@ for full details, source, and references.
 ## Examples
 
 ``` r
-bdl <- import_bundle("HCP1065", "Left Cranial Nerve VII")
+# \donttest{
+# Downloads real atlas data from GitHub releases (requires network access);
+# skip unless TOAD_ALLOW_NETWORK is set.
+if (nzchar(Sys.getenv("TOAD_ALLOW_NETWORK"))) {
+  # Download a single atlas bundle
+  bdl <- import_bundle("HCP1065", "Left Cranial Nerve VII")
 
-if (FALSE) { # \dontrun{
-# Single subject
-bdl <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = "599469")
+  # Single subject
+  bdl <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = "599469")
 
-# Random sample of 10 subjects — returns a bundle_set
-bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = 10L)
+  # Random sample of 10 subjects — returns a bundle_set
+  bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = 10L)
 
-# Specific subjects by ID — returns a bundle_set
-bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = c("599469", "613538"))
-} # }
+  # Specific subjects by ID — returns a bundle_set
+  bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = c("599469", "613538"))
+}
+# }
 ```
