@@ -39,8 +39,8 @@
 #' # Single subject
 #' bdl <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = "599469")
 #'
-#' # Random sample of 10 subjects — returns a bundle_set
-#' bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = 10L)
+#' # Random sample of 2 subjects — returns a bundle_set
+#' bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = 2L)
 #'
 #' # Specific subjects by ID — returns a bundle_set
 #' bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = c("599469", "613538"))
