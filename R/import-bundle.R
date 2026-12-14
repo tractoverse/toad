@@ -33,17 +33,21 @@
 #' @export
 #' @examples
 #' \donttest{
-#' # Download a single atlas bundle (requires internet access)
-#' bdl <- import_bundle("HCP1065", "Left Cranial Nerve VII")
+#' # Downloads real atlas data from GitHub releases (requires network access);
+#' # skip unless TOAD_ALLOW_NETWORK is set.
+#' if (nzchar(Sys.getenv("TOAD_ALLOW_NETWORK"))) {
+#'   # Download a single atlas bundle
+#'   bdl <- import_bundle("HCP1065", "Left Cranial Nerve VII")
 #'
-#' # Single subject
-#' bdl <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = "599469")
+#'   # Single subject
+#'   bdl <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = "599469")
 #'
-#' # Random sample of 2 subjects — returns a bundle_set
-#' bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = 2L)
+#'   # Random sample of 10 subjects — returns a bundle_set
+#'   bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = 10L)
 #'
-#' # Specific subjects by ID — returns a bundle_set
-#' bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = c("599469", "613538"))
+#'   # Specific subjects by ID — returns a bundle_set
+#'   bdls <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = c("599469", "613538"))
+#' }
 #' }
 import_bundle <- function(dataset, bundle, subjects = NULL) {
   if (!dataset %in% available_datasets()) {
