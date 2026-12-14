@@ -9,6 +9,12 @@
 \usage{
 HCP1065_CS_A_R()
 }
+\value{
+A \link[fiber:bundle]{fiber::bundle} object containing the requested tractography
+bundle, downloaded on demand from the package's 'GitHub' release. The
+bundle contains streamlines, point data, and metadata describing the
+white matter tract.
+}
 \description{
 The HCP1065 population-averaged tractography atlas is an
 updated atlas from the HCP842 version. The new atlas relies on 1,065

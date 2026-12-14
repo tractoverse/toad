@@ -23,6 +23,13 @@ a \link[fiber:bundle_set]{fiber::bundle_set}.}
 \link[fiber:bundle]{fiber::bundle} object.}
 }}
 }
+\value{
+A \link[fiber:bundle]{fiber::bundle} object if a single subject is requested, or a
+\link[fiber:bundle_set]{fiber::bundle_set} otherwise, containing the requested tractography
+bundle(s) downloaded on demand from the package's 'GitHub' release. Each
+bundle contains streamlines, point data, and metadata describing the
+white matter tract for one subject.
+}
 \description{
 This dataset contains segmentations of 72 white matter tracts obtained from
 105 subjects included in the Human Connectome Project (HCP) Young Adult

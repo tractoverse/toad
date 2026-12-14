@@ -32,9 +32,10 @@
 #'
 #' @export
 #' @examples
+#' \donttest{
+#' # Download a single atlas bundle (requires internet access)
 #' bdl <- import_bundle("HCP1065", "Left Cranial Nerve VII")
 #'
-#' \dontrun{
 #' # Single subject
 #' bdl <- import_bundle("TractSeg", "Left Arcuate Fasciculus", subjects = "599469")
 #'
