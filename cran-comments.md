@@ -1,3 +1,17 @@
+## Resubmission
+
+This is a resubmission of **toad 0.1.0** (Tractography Open Atlas Data),
+addressing the following CRAN feedback:
+
+- References added to the `DESCRIPTION` description in the
+  `authors (year) <doi:...>` format.
+- Package, software and API names are quoted with single quotes in the
+  `DESCRIPTION` title and description.
+- All acronyms are explained in the `DESCRIPTION` description text.
+- `\value` documentation added to all exported functions.
+- `\dontrun{}` replaced with `\donttest{}` in examples.
+- Copyright holder filled in in the `LICENSE` file.
+
 ## Submission
 
 This is the initial submission of **toad 0.1.0** (Tractography Open Atlas Data)
